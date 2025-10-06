@@ -1,0 +1,18 @@
+# Ignorer node_modules (EAS va le regénérer)
+node_modules
+
+# Ignorer git
+.git
+.gitignore
+
+# Ignorer cache Expo
+.expo
+
+# Ignorer IDE et éditeurs
+.vscode
+.idea
+
+# Ignorer fichiers inutiles
+*.md
+*.log
+*.tmp
